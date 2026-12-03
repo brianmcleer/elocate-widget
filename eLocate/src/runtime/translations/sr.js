@@ -74,7 +74,7 @@ System.register([], function (e) {
         helpSearchPlaceholder: "Pretraži vodiè (probajadresa ililatitude",
         helpNoMatches: "Ništa u vodièu ne odgovara toj reèi.",
         helpAnd: "I",
-        helpOr: "Ili",
+        helpOr: "ili",
         firstRunTitle: "Novi ovde?",
         firstRunBody: "Odaberite karticu na vrhu, ukucajte adresu ili koordinate i kliknite na Locate, a mesto je obeleženo na mapi.",
         firstRunHelpLink: "Otvori vodiè.",

@@ -17,7 +17,7 @@ System.register([], function (e) {
         resultsfoundlabel: "Výsledky nájdené:",
         resultsLayerTitle: "Vylepšené výsledky vyhľadávania",
         clear: "Vyčistiť",
-        ok: "OK",
+        ok: "Ok",
         widgetversion: "Vylepšené informácie o verzii Widget",
         widgetverstr: "Verzia prvku",
         wabversionmsg: "Widget je navrhnutý tak, aby bežal vo verzii Experience Builder",

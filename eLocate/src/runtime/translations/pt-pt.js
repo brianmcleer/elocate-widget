@@ -74,7 +74,7 @@ System.register([], function (e) {
         helpSearchPlaceholder: "Procure no guia (tente \"endereço\" ou \"latitude\")",
         helpNoMatches: "Nada no guia corresponde a essa palavra. Tente outro, ou abra as seções acima.",
         helpAnd: "E",
-        helpOr: "Ou",
+        helpOr: "ou",
         firstRunTitle: "Nova aqui?",
         firstRunBody: "Escolha uma aba no topo, digite um endereço ou coordenadas e clique em Localizar, e o lugar está marcado no mapa.",
         firstRunHelpLink: "Abra o guia.",

@@ -31,7 +31,7 @@ System.register([], function (e) {
         ylabel: "Y Label",
         wkid: "WKID",
         tfwkid: "Transform WKID",
-        name: "الاسم",
+        name: "اسم",
         forward: "للأمام",
         reverse: "عكس",
         cName: "نظام التنسيق",

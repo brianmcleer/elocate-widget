@@ -117,7 +117,7 @@ System.register([], function (e) {
         wkidValidNoName: "Projekcijas dzinējs atbalsta šo WKID.",
         datumTransform: "Ģeodēziskā datuma transformācija",
         transformAuto: "Automātisks (labākais kartes zonai)",
-        transformNone: "Neviens",
+        transformNone: "Nav",
         transformCustom: "Pielāgots (no vecākas konfigurācijas)",
         transformHint: "Izmanto starp šo koordinātu sistēmu un WGS84. Automātiski izvēlas labāko vienādojumu balstītu transformāciju kartes zonā.",
         inverse: "apgriezti",

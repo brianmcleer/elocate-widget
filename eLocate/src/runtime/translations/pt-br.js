@@ -17,7 +17,7 @@ System.register([], function (e) {
         resultsfoundlabel: "Resultados encontrados:",
         resultsLayerTitle: "Resultados de localização aprimorados",
         clear: "Limpar",
-        ok: "Ok",
+        ok: "OK",
         widgetversion: "Informações sobre a localização aprimorada do Widget",
         widgetverstr: "Versão do Widget",
         wabversionmsg: "Widget foi projetado para funcionar na versão do Experience Builder.",

@@ -74,7 +74,7 @@ System.register([], function (e) {
         helpSearchPlaceholder: "Iskanje vodnika (poskusite \"naslov\" ali \"zemljepisna širina\")",
         helpNoMatches: "Nič v vodiču se ne ujema s to besedo. Poskusite drugo ali pa odprite zgornje oddelke.",
         helpAnd: "in",
-        helpOr: "Ali",
+        helpOr: "ali",
         firstRunTitle: "Nova tukaj?",
         firstRunBody: "Izberite zavihek na vrhu, vnesite naslov ali koordinate in kliknite Locate, mesto pa je označeno na zemljevidu.",
         firstRunHelpLink: "Odpri vodič.",

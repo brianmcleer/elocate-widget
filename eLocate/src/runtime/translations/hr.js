@@ -74,7 +74,7 @@ System.register([], function (e) {
         helpSearchPlaceholder: "Traži vodič (pokušajte adresa ililatitude",
         helpNoMatches: "Ništa u vodiču ne odgovara toj riječi. Pokušajte drugi, ili otvorite dijelove iznad.",
         helpAnd: "I",
-        helpOr: "Ili",
+        helpOr: "ili",
         firstRunTitle: "Novi ovdje?",
         firstRunBody: "Odaberite karticu na vrhu, upišite adresu ili koordinate i kliknite Locate, a mjesto je označeno na karti.",
         firstRunHelpLink: "Otvori vodič.",

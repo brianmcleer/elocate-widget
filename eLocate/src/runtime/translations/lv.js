@@ -74,7 +74,7 @@ System.register([], function (e) {
         helpSearchPlaceholder: "Meklēt ceļvedi (try \"adrese\" vai \"platums\")",
         helpNoMatches: "Nekas ceļvedī neatbilst šim vārdam. Mēģiniet citu, vai atvērt sadaļas iepriekš.",
         helpAnd: "un",
-        helpOr: "Vai",
+        helpOr: "vai",
         firstRunTitle: "Jauna šeit?",
         firstRunBody: "Izvēlieties cilni augšā, ierakstiet adresi vai koordinātas un noklikšķiniet uz Atrast, un vieta ir atzīmēta kartē.",
         firstRunHelpLink: "Atveriet ceļvedi.",

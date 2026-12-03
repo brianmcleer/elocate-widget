@@ -17,7 +17,7 @@ System.register([], function (e) {
         resultsfoundlabel: "Результати пошуку:",
         resultsLayerTitle: "Покращені результати локації",
         clear: "Очистити",
-        ok: "OK",
+        ok: "Ok",
         widgetversion: "Розширена локація Widget Версія інформація",
         widgetverstr: "Версія Віджети",
         wabversionmsg: "Widget призначений для запуску в версії конструктора",

@@ -74,7 +74,7 @@ System.register([], function (e) {
         helpSearchPlaceholder: "De gids doorzoeken (probeer \"adres\" of \"breedte\")",
         helpNoMatches: "Niets in de gids komt overeen met dat woord. Probeer een andere, of open de bovenstaande secties.",
         helpAnd: "en",
-        helpOr: "Of",
+        helpOr: "of",
         firstRunTitle: "Nieuw hier?",
         firstRunBody: "Kies een tabblad bovenaan, typ een adres of coördinaten en klik op lokaliseren, en de plaats is gemarkeerd op de kaart.",
         firstRunHelpLink: "Open de gids.",

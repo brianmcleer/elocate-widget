@@ -74,7 +74,7 @@ System.register([], function (e) {
         helpSearchPlaceholder: "Căutaţi ghidul (încercaţi \"adresă\" sau \"latitudine\")",
         helpNoMatches: "Nimic din ghid nu se potriveşte cu acest cuvânt. Încearcă altul, sau deschide secţiunile de mai sus.",
         helpAnd: "și",
-        helpOr: "Sau",
+        helpOr: "sau",
         firstRunTitle: "Nou aici?",
         firstRunBody: "Alege o filă în partea de sus, tastați o adresă sau coordonate și faceți clic pe Locate, iar locul este marcat pe hartă.",
         firstRunHelpLink: "Deschide ghidul.",

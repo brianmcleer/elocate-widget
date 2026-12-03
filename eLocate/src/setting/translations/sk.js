@@ -31,7 +31,7 @@ System.register([], function (e) {
         ylabel: "Y Označenie",
         wkid: "WKID",
         tfwkid: "Transformovať WKID",
-        name: "Názov",
+        name: "Meno",
         forward: "Dopredu",
         reverse: "Obrátiť",
         cName: "ID súradnicového systému",

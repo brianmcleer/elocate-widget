@@ -56,7 +56,7 @@ System.register([], function (e) {
         enterUrl: "Bir GeocodeServer URL'i girin",
         invalidUrlMessage: "Bu URL bir geocode servisi Deneyimi Builder okumayabilir.",
         helpSection: "Yardım rehberi Yardım",
-        showHelp: "Show help guide",
+        showHelp: "Yardım kılavuzunu göster",
         showHelpTip: "In-widget yardım rehberi açan soru işaret düğmesine ve ilk parça ipucunu gösterin.",
         coordFormat: "Biçim",
         fmtXY: "X ve Y",

@@ -135,7 +135,7 @@
       },
       "locales": {
         "ar": {
-          "file": "cb8f3ef3d144",
+          "file": "5b0e07f1b2d0",
           "counts": {
             "esri": 30,
             "esri-check": 3,
@@ -617,8 +617,8 @@
         "bg": {
           "file": "be36887148bc",
           "counts": {
-            "esri": 30,
-            "esri-check": 3,
+            "esri": 29,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -1095,14 +1095,14 @@
           }
         },
         "bs": {
-          "file": "f4498122b235",
+          "file": "d2d9adb1c853",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -1352,6 +1352,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "ili",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Izaberite karticu na vrhu, unesite adresu ili koordinate i kliknite na Locate, a mjesto je označeno na karti.",
               "src": "machine",
@@ -1577,8 +1582,8 @@
         "ca": {
           "file": "cd3cba763cdd",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 30,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -2055,14 +2060,14 @@
           }
         },
         "cs": {
-          "file": "a8e8a72e63e7",
+          "file": "fc025ec0189c",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -2312,6 +2317,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "nebo",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Vyberte si kartu v horní části, napište adresu nebo souřadnice a klepněte na tlačítko Vyhledat, a místo je vyznačeno na mapě.",
               "src": "machine",
@@ -2535,14 +2545,14 @@
           }
         },
         "da": {
-          "file": "229cf6a77521",
+          "file": "4b4bfd1c5a17",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -2791,6 +2801,11 @@
               "t": "Søg i guiden (prøv \"adresse\" eller \"bredde\")",
               "src": "machine",
               "h": "5a1907b10cca"
+            },
+            "helpOr": {
+              "t": "eller",
+              "src": "machine",
+              "h": "1758356db217"
             },
             "firstRunBody": {
               "t": "Vælg en fane øverst, skriv en adresse eller koordinater og klik på Find, og stedet er markeret på kortet.",
@@ -3497,12 +3512,12 @@
         "el": {
           "file": "1f6909cbad5c",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -3571,6 +3586,11 @@
               "t": "Παράδειγμα:",
               "src": "machine",
               "h": "c63737abd734"
+            },
+            "locate": {
+              "t": "Εντοπισμός",
+              "src": "machine",
+              "h": "55a6907830e4"
             },
             "drawpointtooltip": {
               "t": "Έλεγχος της διεύθυνσης των τόπων",
@@ -3977,8 +3997,8 @@
         "es": {
           "file": "28d827141ad8",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 30,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -4935,14 +4955,14 @@
           }
         },
         "fi": {
-          "file": "cb3f3da264bf",
+          "file": "ae88580024cc",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -5192,6 +5212,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "tai",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Valitse välilehti yläreunasta, kirjoita osoite tai koordinaatit ja napsauta Locate, ja paikka on merkitty kartalle.",
               "src": "machine",
@@ -5415,14 +5440,14 @@
           }
         },
         "fr": {
-          "file": "19d3eb2c6edc",
+          "file": "11bde17f2263",
           "counts": {
-            "esri": 31,
+            "esri": 30,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -5671,6 +5696,11 @@
               "t": "Chercher dans le guide (essayer \"adresse\" ou \"latitude\")",
               "src": "machine",
               "h": "5a1907b10cca"
+            },
+            "helpOr": {
+              "t": "ou",
+              "src": "machine",
+              "h": "1758356db217"
             },
             "firstRunBody": {
               "t": "Choisissez un onglet en haut, tapez une adresse ou des coordonnées et cliquez sur Localiser, et l'endroit est marqué sur la carte.",
@@ -6380,14 +6410,14 @@
           }
         },
         "hr": {
-          "file": "b9fcb0520f14",
+          "file": "55f04a487426",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -6637,6 +6667,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "ili",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Odaberite karticu na vrhu, upišite adresu ili koordinate i kliknite Locate, a mjesto je označeno na karti.",
               "src": "machine",
@@ -6860,14 +6895,14 @@
           }
         },
         "hu": {
-          "file": "d9b215b4d61c",
+          "file": "3d7f6fa5cac9",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -7117,6 +7152,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "vagy",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Válassza ki a lap tetején, írja be a címet vagy koordinátákat, és kattintson a Locate, és a hely van jelölve a térképen.",
               "src": "machine",
@@ -7340,14 +7380,14 @@
           }
         },
         "id": {
-          "file": "7d95fa793e49",
+          "file": "0ca92254c3ee",
           "counts": {
-            "esri": 30,
-            "esri-check": 3,
+            "esri": 28,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -7597,6 +7637,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "atau",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Pilih sebuah tab di bagian atas, ketik sebuah alamat atau koordinat dan klik Locate, dan tempat itu ditandai pada peta.",
               "src": "machine",
@@ -7822,8 +7867,8 @@
         "it": {
           "file": "a50506d0e8fb",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 29,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -8302,8 +8347,8 @@
         "ja": {
           "file": "329f42467176",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 30,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -8782,8 +8827,8 @@
         "ko": {
           "file": "110343ecae69",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 29,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -9260,14 +9305,14 @@
           }
         },
         "lt": {
-          "file": "ddca60945aac",
+          "file": "b3df4aeb05ef",
           "counts": {
-            "esri": 30,
-            "esri-check": 3,
+            "esri": 27,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -9517,6 +9562,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "arba",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Pasirinkite skirtuką viršuje, įveskite adresą ar koordinates ir spustelėkite lokuoti, ir vieta yra pažymėta žemėlapyje.",
               "src": "machine",
@@ -9740,14 +9790,14 @@
           }
         },
         "lv": {
-          "file": "004d5c0e64ca",
+          "file": "3e8a0a551878",
           "counts": {
-            "esri": 31,
+            "esri": 30,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -9997,6 +10047,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "vai",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Izvēlieties cilni augšā, ierakstiet adresi vai koordinātas un noklikšķiniet uz Atrast, un vieta ir atzīmēta kartē.",
               "src": "machine",
@@ -10220,14 +10275,14 @@
           }
         },
         "no": {
-          "file": "7b63298759c0",
+          "file": "6d59176edc1a",
           "counts": {
-            "esri": 30,
-            "esri-check": 3,
+            "esri": 28,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -10477,6 +10532,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "eller",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Velg en fane øverst, skriv en adresse eller koordinater og klikk Finn, og stedet er merket på kartet.",
               "src": "machine",
@@ -10700,14 +10760,14 @@
           }
         },
         "nl": {
-          "file": "f4aeac3b1438",
+          "file": "4277536755f3",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -10957,6 +11017,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "of",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Kies een tabblad bovenaan, typ een adres of coördinaten en klik op lokaliseren, en de plaats is gemarkeerd op de kaart.",
               "src": "machine",
@@ -11182,8 +11247,8 @@
         "pl": {
           "file": "5a738891634f",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 30,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -11660,7 +11725,7 @@
           }
         },
         "pt-br": {
-          "file": "e1f9311f2be4",
+          "file": "89e990b496b9",
           "counts": {
             "esri": 28,
             "esri-check": 3,
@@ -12150,14 +12215,14 @@
           }
         },
         "pt-pt": {
-          "file": "6b8293aa9e95",
+          "file": "3cfb1b956bc0",
           "counts": {
-            "esri": 29,
+            "esri": 28,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 95,
+            "machine": 96,
             "stale": 0,
             "missing": 0
           },
@@ -12417,6 +12482,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "ou",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Escolha uma aba no topo, digite um endereço ou coordenadas e clique em Localizar, e o lugar está marcado no mapa.",
               "src": "machine",
@@ -12640,14 +12710,14 @@
           }
         },
         "ro": {
-          "file": "7904d3ea2d12",
+          "file": "38bbb518a5c1",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 29,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -12897,6 +12967,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "sau",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Alege o filă în partea de sus, tastați o adresă sau coordonate și faceți clic pe Locate, iar locul este marcat pe hartă.",
               "src": "machine",
@@ -13122,8 +13197,8 @@
         "ru": {
           "file": "e1d8474cc0bd",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 28,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -13600,7 +13675,7 @@
           }
         },
         "sk": {
-          "file": "ab9c61aeb5dc",
+          "file": "f0466bac3240",
           "counts": {
             "esri": 30,
             "esri-check": 3,
@@ -14080,14 +14155,14 @@
           }
         },
         "sl": {
-          "file": "c19fa887a309",
+          "file": "da7c092964dd",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 29,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -14337,6 +14412,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "ali",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Izberite zavihek na vrhu, vnesite naslov ali koordinate in kliknite Locate, mesto pa je označeno na zemljevidu.",
               "src": "machine",
@@ -14560,14 +14640,14 @@
           }
         },
         "sr": {
-          "file": "142cc3bf878d",
+          "file": "e5099db72408",
           "counts": {
-            "esri": 31,
+            "esri": 30,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 91,
+            "machine": 92,
             "stale": 0,
             "missing": 0
           },
@@ -14807,6 +14887,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "ili",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Odaberite karticu na vrhu, ukucajte adresu ili koordinate i kliknite na Locate, a mesto je obeleženo na mapi.",
               "src": "machine",
@@ -15030,14 +15115,14 @@
           }
         },
         "sv": {
-          "file": "4554b26c3073",
+          "file": "3bdf987e2895",
           "counts": {
-            "esri": 29,
+            "esri": 28,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -15286,6 +15371,11 @@
               "t": "Sök guiden (försök \"adress\" eller \"latitud\")",
               "src": "machine",
               "h": "5a1907b10cca"
+            },
+            "helpOr": {
+              "t": "eller",
+              "src": "machine",
+              "h": "1758356db217"
             },
             "firstRunBody": {
               "t": "Välj en flik högst upp, skriv en adress eller koordinater och klicka på Leta, och platsen är markerad på kartan.",
@@ -16950,7 +17040,7 @@
           }
         },
         "uk": {
-          "file": "ee3ae7ff1134",
+          "file": "09a878997634",
           "counts": {
             "esri": 30,
             "esri-check": 3,
@@ -17430,14 +17520,14 @@
           }
         },
         "vi": {
-          "file": "b62c82e09929",
+          "file": "b84a4717d8f3",
           "counts": {
-            "esri": 30,
+            "esri": 29,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 93,
+            "machine": 94,
             "stale": 0,
             "missing": 0
           },
@@ -17687,6 +17777,11 @@
               "src": "machine",
               "h": "5a1907b10cca"
             },
+            "helpOr": {
+              "t": "hay",
+              "src": "machine",
+              "h": "1758356db217"
+            },
             "firstRunBody": {
               "t": "Chọn một trang ở phía trên, gõ địa chỉ hay tọa độ rồi nhấn vào, và địa điểm được đánh dấu trên bản đồ.",
               "src": "machine",
@@ -17912,8 +18007,8 @@
         "zh-hk": {
           "file": "ae79a63ee190",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 30,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -18392,8 +18487,8 @@
         "zh-tw": {
           "file": "ae79a63ee190",
           "counts": {
-            "esri": 31,
-            "esri-check": 2,
+            "esri": 30,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -19007,10 +19102,10 @@
       },
       "locales": {
         "ar": {
-          "file": "53e6df8127f5",
+          "file": "f2467e30beb3",
           "counts": {
-            "esri": 21,
-            "esri-check": 0,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -21182,10 +21277,10 @@
           }
         },
         "cs": {
-          "file": "2b516c89406d",
+          "file": "2e441b4ffdef",
           "counts": {
-            "esri": 22,
-            "esri-check": 1,
+            "esri": 21,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -22262,14 +22357,14 @@
           }
         },
         "de": {
-          "file": "7b263ebef145",
+          "file": "75857bef8369",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 108,
+            "machine": 107,
             "stale": 0,
             "missing": 1
           },
@@ -22483,11 +22578,6 @@
               "t": "Hilfestellung",
               "src": "machine",
               "h": "d299aafb825a"
-            },
-            "showHelp": {
-              "t": "Show Help Guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             },
             "showHelpTip": {
               "t": "Zeigt den Fragezeichen-Button an, der das In-Widget-Hilfehandbuch und den First-Run-Hinweis öffnet.",
@@ -25524,8 +25614,8 @@
         "he": {
           "file": "474467467835",
           "counts": {
-            "esri": 21,
-            "esri-check": 0,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -26619,8 +26709,8 @@
         "hu": {
           "file": "b955d0d15d2d",
           "counts": {
-            "esri": 24,
-            "esri-check": 0,
+            "esri": 23,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -27154,8 +27244,8 @@
         "id": {
           "file": "5693774bb258",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -27699,8 +27789,8 @@
         "it": {
           "file": "3eb5499fb44c",
           "counts": {
-            "esri": 23,
-            "esri-check": 0,
+            "esri": 22,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -29867,7 +29957,7 @@
           }
         },
         "lv": {
-          "file": "1efff2d79e2f",
+          "file": "2dd8c2fa4a30",
           "counts": {
             "esri": 22,
             "esri-check": 1,
@@ -33134,8 +33224,8 @@
         "ro": {
           "file": "e9e56433c2a7",
           "counts": {
-            "esri": 23,
-            "esri-check": 0,
+            "esri": 22,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -34212,10 +34302,10 @@
           }
         },
         "sk": {
-          "file": "d50bf27380a8",
+          "file": "230f43556353",
           "counts": {
-            "esri": 23,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -35297,7 +35387,7 @@
           }
         },
         "sr": {
-          "file": "85591f7c615c",
+          "file": "9543a9ced4e4",
           "counts": {
             "esri": 23,
             "esri-check": 1,
@@ -35834,8 +35924,8 @@
         "sv": {
           "file": "d6384ae9282d",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -36379,8 +36469,8 @@
         "th": {
           "file": "62f1e4e02cd0",
           "counts": {
-            "esri": 20,
-            "esri-check": 1,
+            "esri": 21,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -36927,14 +37017,14 @@
           }
         },
         "tr": {
-          "file": "629634d607a4",
+          "file": "3b8d41fa012c",
           "counts": {
-            "esri": 22,
+            "esri": 23,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 106,
+            "machine": 105,
             "stale": 0,
             "missing": 1
           },
@@ -37143,11 +37233,6 @@
               "t": "Yardım rehberi Yardım",
               "src": "machine",
               "h": "d299aafb825a"
-            },
-            "showHelp": {
-              "t": "Show help guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             },
             "showHelpTip": {
               "t": "In-widget yardım rehberi açan soru işaret düğmesine ve ilk parça ipucunu gösterin.",

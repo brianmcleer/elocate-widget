@@ -117,7 +117,7 @@ System.register([], function (e) {
         wkidValidNoName: "Projekcijski motor podržava ovaj WKID.",
         datumTransform: "Datumska transformacija",
         transformAuto: "Automatski (najbolji za područje mape)",
-        transformNone: "Nijedan",
+        transformNone: "Ništa",
         transformCustom: "Prilagođeno (iz starije konfiguracije)",
         transformHint: "Koristi se između ovog koordinatnog sistema i WGS84. Automatski odabire najbolju transformaciju zasnovanu na jednačinama za područje mape.",
         inverse: "inverzno.",
