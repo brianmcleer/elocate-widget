@@ -3,6 +3,17 @@
 Newest first. For the full record of modifications to Robert Scheitlin's original Enhanced
 Locate widget, see `CHANGES.md`.
 
+## 1.21.2 (2026-12-04)
+
+Esri developer guidance check for Experience Builder 1.22 (Maps SDK 5.x):
+
+- Address search, Inspector lookups and zooms pass an `AbortSignal`. A new Inspector click or zoom
+  cancels the one before, so a slow reply can no longer replace a newer result, and everything is
+  cancelled when the widget closes. A cancelled request is not reported as an error.
+- The progress bar stops animating when the system asks for reduced motion.
+- The map view type comes from `JimuMapView` instead of the deprecated `__esri` namespace.
+- README names Experience Builder 1.22.
+
 ## 1.21.1 (2026-09-23)
 
 - Security: the results list strips markup from its labels completely (repeat until no tag is

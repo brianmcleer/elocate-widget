@@ -95,6 +95,10 @@ export function getStyle(theme: ThemeVariables, widgetConfig: IMConfig): Seriali
       width: 100%;
     }
     
+    @media (prefers-reduced-motion: reduce) {
+      .pro-bar-candy { animation: none; }
+    }
+
     .pro-bar-candy {
       animation: progress .6s linear infinite;
       /* Don't touch this */

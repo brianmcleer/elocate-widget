@@ -6,7 +6,7 @@ at that spot.
 
 **Enhanced Locate was written by Robert Scheitlin**, first for Web AppBuilder and then for
 Experience Builder (version 1.9, 2022). This is his widget, brought up to date for Experience
-Builder 1.21 by the City of Grand Junction GIS Division and shared under the same Apache 2.0
+Builder 1.22 by the City of Grand Junction GIS Division and shared under the same Apache 2.0
 license. Robert's original post:
 https://community.esri.com/en/discussion/1141368/enhanced-locate-widget-1-9-8-4-22
 
@@ -40,7 +40,7 @@ https://community.esri.com/en/discussion/1141368/enhanced-locate-widget-1-9-8-4-
 
 ## Requirements
 
-- ArcGIS Experience Builder **Developer Edition 1.21** (React 19, ArcGIS Maps SDK 5.x).
+- ArcGIS Experience Builder **Developer Edition 1.22** (React 19, ArcGIS Maps SDK 5.x).
 - A Map widget in the same app.
 - Experience Builder 1.18 and earlier (React 18) are not supported. For Experience Builder 1.9
   to 1.13, use Robert's original 1.9 release from his post.
@@ -62,7 +62,7 @@ https://community.esri.com/en/discussion/1141368/enhanced-locate-widget-1-9-8-4-
    widget pick this one up without being rebuilt.
 
 2. The widget has no third-party dependencies. From the `client` folder, run the install you
-   normally run (`pnpm install` on 1.21), then restart the client (`pnpm start`).
+   normally run (`pnpm install` on 1.21 and later), then restart the client (`pnpm start`).
 3. In the builder, add **Enhanced Locate** to a page, pick the Map widget in its settings, and
    set up the geocode service and coordinate units.
 

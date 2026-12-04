@@ -123,6 +123,12 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
   /** Units and result formats read through the migration helpers, cached per config object. */
   unitsCache: { config: any, units: pointunit[] } = { config: null, units: [] }
   exampleRequest = 0
+  /**
+   * One AbortController per kind of request (Esri: cancel old work before new work starts, and
+   * everything on unmount). A newer inspector click or zoom cancels the older one, so a slow
+   * response can no longer replace a newer result.
+   */
+  aborters: { [kind: string]: AbortController } = {}
   popupWatchHandle: { remove: () => void }
   /** Refreshes the Coordinates tab example each time the map stops moving. */
   exampleWatchHandle: { remove: () => void }
@@ -245,7 +251,22 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
 
   // ── Map helpers (Maps SDK 5.x safe) ────────────────────────────────────────
 
-  getView = (): __esri.MapView | null => this.state.jimuMapView?.view ?? null
+  getView = (): JimuMapView['view'] | null => this.state.jimuMapView?.view ?? null
+
+  /** Cancels the previous request of this kind and returns the signal for the new one. */
+  newSignal = (kind: string): AbortSignal => {
+    this.aborters[kind]?.abort()
+    const ctl = new AbortController()
+    this.aborters[kind] = ctl
+    return ctl.signal
+  }
+
+  abortAll = (): void => {
+    Object.keys(this.aborters).forEach(k => { this.aborters[k]?.abort() })
+    this.aborters = {}
+  }
+
+  isAbort = (err: any): boolean => err?.name === 'AbortError'
 
   /** view.popup is created lazily on 5.x and may be undefined until a popup opens. */
   closeMapPopup = (): void => {
@@ -333,6 +354,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
 
   componentWillUnmount () {
     this.isMounted = false
+    this.abortAll()
     clearTimeout(this.timer)
     this.teardownPopupListeners()
     this.popupWatchHandle?.remove()
@@ -593,7 +615,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
       })
       if (this.autoCloseNum !== Number.NEGATIVE_INFINITY) this.timedClose()
     }
-    view.goTo(target).then(open, open)
+    view.goTo(target, { signal: this.newSignal('goTo') }).then(open, (err) => { if (!this.isAbort(err)) open() })
   }
 
   showLocation = (locResult: listItem) => {
@@ -625,7 +647,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
     }
     if (config.locator?.countryCode) params.countryCode = config.locator.countryCode
     if (this.state.addSearchExtent && this.state.showExtentCbx) params.searchExtent = view.extent
-    locator.addressToLocations(this.geocode.url, params).then(this.addresslocateResult, this.onSearchError)
+    locator.addressToLocations(this.geocode.url, params, { signal: this.newSignal('search') }).then(this.addresslocateResult, this.onSearchError)
   }
 
   addresslocateResult = async (addresses: AddressCandidate[]) => {
@@ -704,6 +726,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
   }
 
   onSearchError = (error) => {
+    if (this.isAbort(error) || !this.isMounted) return
     console.debug(error)
     this.beacon?.error(error, 'address-search')
     this.clearResultsHandler(null, false)
@@ -864,13 +887,14 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
       const g = new Graphic({ geometry: event.mapPoint, symbol: this.pointSymbol })
       this.drawLayer.removeAll()
       this.drawLayer.add(g)
-      locator.locationToAddress(this.geocode.url, { location: event.mapPoint, outSpatialReference: view.spatialReference })
+      locator.locationToAddress(this.geocode.url, { location: event.mapPoint, outSpatialReference: view.spatialReference }, { signal: this.newSignal('inspect') })
         .then(this.rlocateResult, this.locateError)
       if (!this.props.config.keepinspectoractive) this.stopInspector()
     })
   }
 
   locateError = (info) => {
+    if (this.isAbort(info) || !this.isMounted) return
     console.error(info)
     this.drawLayer?.removeAll()
     if (!this.props.config.keepinspectoractive) this.stopInspector()

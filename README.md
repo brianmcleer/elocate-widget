@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/github/license/brianmcleer/elocate-widget)](LICENSE) [![Release](https://img.shields.io/github/v/release/brianmcleer/elocate-widget?display_name=tag)](https://github.com/brianmcleer/elocate-widget/releases) [![Issues](https://img.shields.io/github/issues/brianmcleer/elocate-widget)](https://github.com/brianmcleer/elocate-widget/issues)
 
 GitHub home of the **Enhanced Locate (eLocate)** custom widget for ArcGIS Experience Builder
-Developer Edition 1.21.
+Developer Edition 1.22.
 
 The widget finds a place by address, by coordinates in any configured coordinate system, or by
 clicking the map to get the address at that spot, and lists the results.
@@ -11,7 +11,7 @@ clicking the map to get the address at that spot, and lists the results.
 **Enhanced Locate is Robert Scheitlin's widget.** He wrote it for Web AppBuilder, ported it to
 Experience Builder, and shared version 1.9 on Esri Community in 2022. It stopped working around
 Experience Builder 1.14, and people kept asking on his thread for a version that runs on the
-current release. The City of Grand Junction GIS Division updated it for Experience Builder 1.21
+current release. The City of Grand Junction GIS Division updated it for Experience Builder 1.21 and 1.22
 (ArcGIS Maps SDK 5.x), fixed the bugs reported on that thread, and publishes it here under the
 same Apache 2.0 license with full credit to Robert. See [`eLocate/CHANGES.md`](eLocate/CHANGES.md)
 for exactly what changed.
@@ -43,7 +43,7 @@ nothing else depends on them.
 
 1. Extract the zip so the result is `client/your-extensions/widgets/eLocate/manifest.json`. The
    manifest sits directly inside the `eLocate` folder, not nested a second level deep.
-2. From the `client` folder, run your usual install (`pnpm install` on 1.21) and restart the
+2. From the `client` folder, run your usual install (`pnpm install` on 1.21 and later) and restart the
    client (`pnpm start`). The widget has no third-party dependencies.
 3. Add **Enhanced Locate** to a page that has a Map widget and pick the map in its settings.
 
@@ -77,11 +77,11 @@ elocate-widget/
 From a terminal opened in this folder (PowerShell, regular):
 
 ```
-powershell -ExecutionPolicy Bypass -File .\publish.ps1 -Release v1.21.0
+powershell -ExecutionPolicy Bypass -File .\publish.ps1 -Release v1.21.2
 ```
 
 The first run initializes git, creates the public GitHub repo with `gh`, pushes, and cuts the
-release. Later runs sync the widget from `C:\arcgis-experience-builder-1.21\client\your-extensions\widgets\eLocate`
+release. Later runs sync the widget from `C:\arcgis-experience-builder-1.22\client\your-extensions\widgets\eLocate`
 and push; add `-Release vX.Y.Z` for a new downloadable version. The tag must match the version in
 `manifest.json` and `package.json`, which are bumped together in the Experience Builder folder.
 
